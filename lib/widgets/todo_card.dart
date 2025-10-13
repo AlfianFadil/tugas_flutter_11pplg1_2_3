@@ -74,7 +74,7 @@ class TodoItemTile extends StatelessWidget {
                       done ? null : Icons.check_circle_outline,
                       color: done ? null : Colors.black,
                     ),
-                    tooltip: done ? 'Sudah selesai' : 'Tandai selesai',
+                    tooltip: done ? 'Sudah selesai' : 'selesai',
                   ),
                   const SizedBox(width: 8),
                   Container(
@@ -90,7 +90,7 @@ class TodoItemTile extends StatelessWidget {
                   done ? null : Icons.check_circle_outline,
                   color: done ? null : Colors.black,
                 ),
-                tooltip: done ? 'Sudah selesai' : 'Tandai selesai',
+                tooltip: done ? 'Sudah selesai' : 'selesai',
               ),
       ),
     );

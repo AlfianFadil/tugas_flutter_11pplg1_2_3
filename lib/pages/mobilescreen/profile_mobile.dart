@@ -19,13 +19,14 @@ class ProfileMobilescreenPage extends StatelessWidget {
         children: [
           SizedBox(height: 16),
           ProfileCard(
-            imagePath: "assets/images/profil1.png",
-            name: "Muhammad Yazid Arsy",
+            imagePath: "assets/alfi.jpg",
+            name: "Alfian fadil",
           ),
           SizedBox(height: 16),
+
           ProfileCard(
-            imagePath: "assets/images/profil2.png",
-            name: "Raden Adika Ruzain Malazi",
+            imagePath: "assets/Aldiky.jpg",
+            name: "Aldiky",
           ),
           SizedBox(height: 16),
           AppButton(
@@ -33,6 +34,7 @@ class ProfileMobilescreenPage extends StatelessWidget {
             textcolor: AppColor.neutrallight,
             backgroundcolor: AppColor.secondaryred,
             onPressed: () {
+              
               Get.dialog(
                 AlertDialog(
                   title: Text("Confirm Logout"),

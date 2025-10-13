@@ -26,16 +26,16 @@ class ProfileWidescreenPager extends StatelessWidget {
                     Flexible(
                       flex: 1,
                       child: ProfileCard(
-                        imagePath: 'assets/images/profil1.png',
-                        name: "Muhammad Yazid Arsy",
+                        imagePath: 'assets/alfi.jpg',
+                        name: "Alfian fadil",
                       ),
                     ),
                     SizedBox(width: 10),
                     Flexible(
                       flex: 1,
                       child: ProfileCard(
-                        imagePath: 'assets/images/profil2.png',
-                        name: "Raden Adika Ruzain Malazi",
+                        imagePath: 'assets/Aldiky.jpg',
+                        name: "Aldiky",
                       ),
                     ),
                   ],

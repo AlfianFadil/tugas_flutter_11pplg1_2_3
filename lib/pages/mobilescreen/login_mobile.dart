@@ -28,7 +28,7 @@ class LoginMobilescreenPage extends StatelessWidget {
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Image.asset('assets/images/icon.png', height: 56),
+                    Image.asset('assets/log.png', height: 56),
                     const SizedBox(height: 8),
                     const Text(
                       'Todolist App',
