@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_project_2_3/widgets/color.dart';
 
 class AppTextField extends StatelessWidget {
   final String label;
@@ -27,9 +28,16 @@ class AppTextField extends StatelessWidget {
       onChanged: onChanged,
       maxLines: obscureText ? 1 : maxLines,
       obscureText: obscureText,
+      style: const TextStyle(color: AppColor.textPrimary),
       decoration: InputDecoration(
-        border: const OutlineInputBorder(),
+        filled: true,
+        fillColor: AppColor.neutrallight,
+        border: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(12),
+          borderSide: const BorderSide(color: AppColor.neutralgraymedium),
+        ),
         labelText: label,
+        labelStyle: const TextStyle(color: AppColor.textSecondary),
         prefixIcon: prefixIcon,
         suffixIcon: suffixIcon,
       ),

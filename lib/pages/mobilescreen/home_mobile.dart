@@ -117,7 +117,7 @@ class HomeMobilescreenPage extends StatelessWidget {
       floatingActionButton: FloatingActionButton(
         backgroundColor: AppColor.primarydark,
         onPressed: () => Get.toNamed(AppRouter.addTodo),
-        child: const Icon(Icons.add, color: Colors.white),
+        child: const Icon(Icons.add, color: Color.fromARGB(255, 0, 0, 0)),
       ),
     );
   }

@@ -14,7 +14,7 @@ class LoginWidescreenPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: Container(
-        color: AppColor.neutrallight,
+        color: const Color.fromARGB(255, 137, 208, 255),
         child: SingleChildScrollView(
           padding: const EdgeInsets.symmetric(horizontal: 100, vertical: 50),
           child: Card(

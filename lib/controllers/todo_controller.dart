@@ -3,7 +3,6 @@ import 'package:flutter_project_2_3/models/todo.dart';
 import 'package:flutter_project_2_3/pages/db_helper/db_helper.dart';
 import 'package:flutter_project_2_3/routes/routes.dart';
 import 'package:flutter_project_2_3/widgets/color.dart';
-
 import 'package:get/get.dart';
 
 class TodoController extends GetxController {

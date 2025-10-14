@@ -29,14 +29,12 @@ class TodoItemTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final borderColor = Theme.of(context).dividerColor.withValues(alpha: 0.35);
-
     return Container(
       margin: const EdgeInsets.symmetric(vertical: 4, horizontal: 5),
       decoration: BoxDecoration(
-        color: tileColor,
+        color: tileColor ?? AppColor.neutrallight,
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: borderColor),
+        border: Border.all(color: AppColor.neutralgraymedium),
       ),
       child: ListTile(
         onTap: onTap,
@@ -44,13 +42,17 @@ class TodoItemTile extends StatelessWidget {
         contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
         leading: Text(
           leadingText,
-          style: const TextStyle(fontWeight: FontWeight.w600),
+          style: const TextStyle(
+            fontWeight: FontWeight.w600,
+            color: AppColor.textPrimary,
+          ),
         ),
         title: Text(
           title,
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
           style: TextStyle(
+            color: AppColor.textPrimary,
             decoration: done ? TextDecoration.lineThrough : null,
           ),
         ),
@@ -59,39 +61,24 @@ class TodoItemTile extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             if (description != null && description!.isNotEmpty)
-              Text(description!, maxLines: 2, overflow: TextOverflow.ellipsis),
-            Text("Category : $category"),
-            Text("Date     : $date"),
+              Text(description!,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(color: AppColor.textSecondary)),
+            Text("Category : $category",
+                style: const TextStyle(color: AppColor.textSecondary)),
+            Text("Date     : $date",
+                style: const TextStyle(color: AppColor.textSecondary)),
           ],
         ),
-        trailing: showSwipeHint
-            ? Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  IconButton(
-                    onPressed: onCheck,
-                    icon: Icon(
-                      done ? null : Icons.check_circle_outline,
-                      color: done ? null : Colors.black,
-                    ),
-                    tooltip: done ? 'Sudah selesai' : 'selesai',
-                  ),
-                  const SizedBox(width: 8),
-                  Container(
-                    width: 2,
-                    height: 40,
-                    color: AppColor.neutralgraymedium,
-                  ),
-                ],
-              )
-            : IconButton(
-                onPressed: onCheck,
-                icon: Icon(
-                  done ? null : Icons.check_circle_outline,
-                  color: done ? null : Colors.black,
-                ),
-                tooltip: done ? 'Sudah selesai' : 'selesai',
-              ),
+        trailing: IconButton(
+          onPressed: onCheck,
+          icon: Icon(
+            done ? Icons.check_circle : Icons.check_circle_outline,
+            color: done ? AppColor.secondarygreen : AppColor.textSecondary,
+          ),
+          tooltip: done ? 'Sudah selesai' : 'Selesai',
+        ),
       ),
     );
   }

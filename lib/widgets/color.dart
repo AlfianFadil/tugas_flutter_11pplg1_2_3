@@ -1,19 +1,20 @@
 import 'package:flutter/material.dart';
 
 class AppColor {
-  // Primary Color 
+  // Primary (aksen biru lembut)
+  static const primaryblue = Color(0xFF64B5F6);
+  static const primarydark = Color(0xFF1E88E5);
 
-  static const primaryblue = Color.fromARGB(255, 59, 130, 246);
-  static const primarydark = Colors.blueAccent;
+  // Secondary
+  static const secondarygreen = Color(0xFF81C784);
+  static const secondaryred = Color(0xFFE57373);
 
-  // Seconday Color
+  // Neutral (untuk teks dan background)
+  static const neutrallight = Color(0xFF1E1E1E); // card bg
+  static const neutralgraymedium = Color(0xFF2C2C2C); // border
+  static const neutralgraydark = Color(0xFF121212); // main bg
 
-  static const secondarygreen = Color.fromARGB(255, 16, 185, 129);
-  static const secondaryred = Color.fromARGB(255, 239, 68, 68);
-
-  // Neutral Color
-
-  static const neutrallight = Color.fromARGB(255, 249, 250, 251);
-  static const neutralgraymedium = Color.fromARGB(255, 156, 163, 175);
-  static const neutralgraydark = Color.fromARGB(255, 55, 65, 81);
+  // Text colors
+  static const textPrimary = Color(0xFFFFFFFF);
+  static const textSecondary = Color(0xFFB0B0B0);
 }

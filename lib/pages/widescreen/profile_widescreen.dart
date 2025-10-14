@@ -35,7 +35,7 @@ class ProfileWidescreenPager extends StatelessWidget {
                       flex: 1,
                       child: ProfileCard(
                         imagePath: 'assets/Aldiky.jpg',
-                        name: "Aldiky",
+                        name: "Aldikky Arfian",
                       ),
                     ),
                   ],

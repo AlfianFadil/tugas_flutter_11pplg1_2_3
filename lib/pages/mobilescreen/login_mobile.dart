@@ -14,7 +14,7 @@ class LoginMobilescreenPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       body: Container(
-        color: AppColor.neutrallight,
+        color: const Color.fromARGB(255, 92, 210, 239),
         child: Center(
           child: Padding(
             padding: const EdgeInsets.all(16),

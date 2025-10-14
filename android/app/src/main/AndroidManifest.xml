@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="flutter_project_20_21_ulangan"
+        android:label="flutter_project_2_3"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_project_2_3/widgets/color.dart';
 
-
 class AppButton extends StatelessWidget {
   final String text;
   final VoidCallback? onPressed;
@@ -27,12 +26,16 @@ class AppButton extends StatelessWidget {
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(12),
           ),
-          elevation: 2,
+          elevation: 4,
+          shadowColor: AppColor.neutralgraymedium,
         ),
         onPressed: onPressed,
         child: Text(
           text,
-          style: TextStyle(color: textcolor ?? AppColor.neutrallight),
+          style: TextStyle(
+            color: textcolor ?? AppColor.textPrimary,
+            fontWeight: FontWeight.w600,
+          ),
         ),
       ),
     );
