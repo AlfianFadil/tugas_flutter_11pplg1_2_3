@@ -3,7 +3,6 @@ import 'package:flutter_project_2_3/controllers/bottom_controller.dart';
 import 'package:flutter_project_2_3/widgets/color.dart';
 import 'package:get/get.dart';
 
-
 class MainMenuMobilescreen extends StatelessWidget {
   MainMenuMobilescreen({super.key});
   final controller = Get.find<BottomNavController>();

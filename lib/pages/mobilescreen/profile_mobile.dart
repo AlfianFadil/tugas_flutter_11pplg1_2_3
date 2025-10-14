@@ -5,7 +5,6 @@ import 'package:flutter_project_2_3/widgets/color.dart';
 import 'package:flutter_project_2_3/widgets/profilecard_widget.dart';
 import 'package:get/get.dart';
 
-
 class ProfileMobilescreenPage extends StatelessWidget {
   ProfileMobilescreenPage({super.key});
 
@@ -14,45 +13,52 @@ class ProfileMobilescreenPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: ListView(
-        padding: const EdgeInsets.all(16),
-        children: [
-          SizedBox(height: 16),
-          ProfileCard(
-            imagePath: "assets/alfi.jpg",
-            name: "Alfian fadil",
-          ),
-          SizedBox(height: 16),
-
-          ProfileCard(
-            imagePath: "assets/Aldiky.jpg",
-            name: "Aldiky",
-          ),
-          SizedBox(height: 16),
-          AppButton(
-            text: "Logout",
-            textcolor: AppColor.neutrallight,
-            backgroundcolor: AppColor.secondaryred,
-            onPressed: () {
-              
-              Get.dialog(
-                AlertDialog(
-                  title: Text("Confirm Logout"),
-                  content: Text("Are you sure you want to log out?"),
-                  actions: [
-                    TextButton(onPressed: () => Get.back(), child: Text("No")),
-                    ElevatedButton(
-                      onPressed: () {
-                        controller.logout();
-                      },
-                      child: Text("Yes"),
-                    ),
-                  ],
-                ),
-              );
-            },
-          ),
-        ],
+      backgroundColor: const Color.fromARGB(255, 137, 208, 255),
+      body: Container(
+        width: double.infinity,
+        height: double.infinity,
+        color: const Color.fromARGB(255, 137, 208, 255),
+        child: ListView(
+          padding: const EdgeInsets.all(16),
+          children: [
+            const SizedBox(height: 16),
+            ProfileCard(
+              imagePath: "assets/alfi.jpg",
+              name: "Alfian fadil",
+            ),
+            const SizedBox(height: 16),
+            ProfileCard(
+              imagePath: "assets/Aldiky.jpg",
+              name: "Aldikky Arfian",
+            ),
+            const SizedBox(height: 16),
+            AppButton(
+              text: "Logout",
+              textcolor: AppColor.neutrallight,
+              backgroundcolor: AppColor.secondaryred,
+              onPressed: () {
+                Get.dialog(
+                  AlertDialog(
+                    title: const Text("Confirm Logout"),
+                    content: const Text("Are you sure you want to log out?"),
+                    actions: [
+                      TextButton(
+                        onPressed: () => Get.back(),
+                        child: const Text("No"),
+                      ),
+                      ElevatedButton(
+                        onPressed: () {
+                          controller.logout();
+                        },
+                        child: const Text("Yes"),
+                      ),
+                    ],
+                  ),
+                );
+              },
+            ),
+          ],
+        ),
       ),
     );
   }
